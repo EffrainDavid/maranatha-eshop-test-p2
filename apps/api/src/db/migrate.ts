@@ -14,4 +14,10 @@ export async function runMigrations() {
   } finally {
     await pool.end();
   }
+  
+}
+
+  if (import.meta.main) {
+  await runMigrations();
+  console.log("Migrasi selesai");
 }
